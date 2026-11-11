@@ -1,0 +1,93 @@
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #0F1D26;
+
+
+}
+
+h1 {
+    text-align: center;
+
+}
+
+video {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0D1A22;
+    border: 2px solid #0C1A25;
+    border-width: 4px;
+    border-radius: 12px;
+    max-width: 400px; 
+    width: 100%;
+    margin: 0 auto;
+
+}
+
+.checkbox-container {
+  display: flex;
+  flex-direction: column;
+    box-shadow: 1px 3px 12px ;
+    border-radius: 6px;
+   
+      
+}
+
+#Genaratet-Paswort{
+    border-width: 1px;
+    border-radius: 6px;
+    background-color: #101E2A;
+    box-shadow: 1px 3px 12px ;
+    width: 200px;
+    height: 30px;
+}
+
+button {
+    background-color: #1A1A1B;
+    border-width: 2px;
+    border-radius: 32px;
+    box-shadow: 1px 3px 12px ;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+
+}
+
+button:active {
+    background-color:yellow;
+    box-shadow: 1px 3px 12px white;
+
+}
+
+.button1 {
+    border-style: dotted;
+}
+
+.button2 {
+    border-style: double;
+    box-shadow: 1px 3px 12px ;
+}
+
+input[type="checkbox"]{
+     cursor: pointer;
+}
+input[type="range"]{
+     cursor: pointer;
+}
+
+footer {
+    background-color: #0C1A25;
+    display: flex;
+    justify-content: center;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
